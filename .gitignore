@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.spyproject/
+.venv/
+
+# Αποτελέσματα, παράγονται από τον κώδικα
+scripts/results/
+diplomatiki/
+paper/
+
+# Ακατέργαστα σήματα του Hydraulic Systems (~650 MB, κατεβαίνουν από το UCI)
+scripts/data/hydraulic_raw/
