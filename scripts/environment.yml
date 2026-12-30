@@ -1,0 +1,15 @@
+# conda env create -f environment.yml
+# conda activate ai4i-thesis
+name: ai4i-thesis   # περιβάλλον της διπλωματικής
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - spyder
+  - pip
+  - pip:
+      - ucimlrepo
