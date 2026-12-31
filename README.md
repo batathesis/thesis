@@ -56,15 +56,31 @@ scripts/
 
 ### 2. Εγκατάσταση
 
-Χρειάζεται Anaconda ή Miniconda. Ανοίξτε το Anaconda Prompt, μεταβείτε στον φάκελο `scripts` και δημιουργήστε το περιβάλλον:
+#### Με Conda
+Ο κώδικας χρησιμοποιεί ξεχωριστό περιβάλλον conda με όνομα `ai4i-thesis`, ώστε οι βιβλιοθήκες του να μην επηρεάζουν άλλες εγκαταστάσεις Python. Το αρχείο `environment.yml` περιέχει όλα όσα χρειάζονται: Python 3.12, NumPy, pandas, scikit-learn, matplotlib, ucimlrepo και Spyder. Δεν απαιτείται ξεχωριστό `pip install`.
 
-```
-cd διαδρομή/προς/τον/φάκελο/scripts
-conda env create -f environment.yml
-conda activate ai4i-thesis
-```
+1. Εγκαταστήστε το Anaconda ή το Miniconda.
+2. Ανοίξτε το Anaconda Prompt και μεταβείτε στον φάκελο `scripts`:
 
-Η δημιουργία του περιβάλλοντος γίνεται μία φορά. Το `conda activate` χρειάζεται σε κάθε νέο παράθυρο εντολών.
+   ```
+   cd διαδρομή/προς/τον/φάκελο/scripts
+   ```
+
+3. Δημιουργήστε το περιβάλλον (μόνο την πρώτη φορά):
+
+   ```
+   conda env create -f environment.yml
+   ```
+
+   Αν το conda ζητήσει αποδοχή των όρων χρήσης (Terms of Service), εκτελέστε τις εντολές που εμφανίζει και επαναλάβετε το βήμα.
+
+4. Ενεργοποιήστε το περιβάλλον (σε κάθε νέο παράθυρο εντολών):
+
+   ```
+   conda activate ai4i-thesis
+   ```
+
+Όλες οι επόμενες εντολές εκτελούνται με ενεργό το περιβάλλον `ai4i-thesis`.
 
 Χωρίς conda, με Python 3.12 ή νεότερη, αρκεί η εντολή:
 
