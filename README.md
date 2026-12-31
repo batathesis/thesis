@@ -57,7 +57,7 @@ scripts/
 ### 2. Εγκατάσταση
 
 #### Με Conda
-Ο κώδικας χρησιμοποιεί ξεχωριστό περιβάλλον conda με όνομα `ai4i-thesis`, ώστε οι βιβλιοθήκες του να μην επηρεάζουν άλλες εγκαταστάσεις Python. Το αρχείο `environment.yml` περιέχει όλα όσα χρειάζονται: Python 3.12, NumPy, pandas, scikit-learn, matplotlib, ucimlrepo και Spyder. Δεν απαιτείται ξεχωριστό `pip install`.
+Ο κώδικας χρησιμοποιεί ξεχωριστό περιβάλλον conda με όνομα `ai4i-thesis`, ώστε οι βιβλιοθήκες του να μην επηρεάζουν άλλες εγκαταστάσεις Python. Το αρχείο `environment.yml` περιέχει όλα όσα χρειάζονται: Python 3.12, NumPy, pandas, scikit-learn, matplotlib, ucimlrepo. Δεν απαιτείται ξεχωριστό `pip install`.
 
 1. Εγκαταστήστε το Anaconda ή το Miniconda.
 2. Ανοίξτε το Anaconda Prompt και μεταβείτε στον φάκελο `scripts`:
